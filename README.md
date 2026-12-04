@@ -7,6 +7,7 @@ rồi làm theo trang **Quy trình** trong app học.
 |---|---|
 | [`.claude/`](.claude) | Bộ quy tắc cho Claude Code: nói tiếng Việt dễ hiểu, không tự xoá đồ, không lộ mật khẩu, ghi tài liệu đúng chỗ |
 | [`du-an-mau/`](du-an-mau) | Hồ sơ dự án mẫu: 5 tờ giấy cần có trước và trong khi làm app (ý tưởng, mô tả, kế hoạch, kiểm thử, nhật ký) |
+| [`bai-giang/`](bai-giang) | Bài giảng dạng chữ, đọc lại sau buổi học (đang có bài 1) |
 
 ## Cách dùng trong 3 bước
 
